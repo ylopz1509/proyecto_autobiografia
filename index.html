@@ -1,0 +1,203 @@
+<!DOCTYPE html> <html>
+<head>
+    <title>Autobiografía - Proyecto</title>
+    <meta charset="UTF-8">
+    
+    <style>
+        /* hace que el scroll sea mas bonito*/
+        html {
+            scroll-behavior: smooth;
+        }
+        /* estilos para el cuerpo */
+        body {
+            background-color: rgb(44, 42, 62);
+        }
+        /* centra todos los títulos h2 y los p */
+        h2 {
+            text-align: center;
+        }
+        p {
+          text-align: center;  
+        }
+
+        /* estilo para el encabezado*/
+        header {
+            background-size: cover;
+            background-position: center;
+            color: beige;
+            text-align: center;
+            padding: 20px 20px;
+            border-bottom: 2px solid #ee6d03; /*para agregar un borde al final del encabezado, ya que no usare imagen*/
+            margin: 40px auto;
+        }
+        nav a {
+            color: beige;
+            font-weight: bold;
+            margin: 0 15px;
+        }
+        /* cambia el color de los botones del encabezado */
+        nav a:hover {
+            color: #ee6d03;
+        }
+        
+        /* define el estilo de las lineas beige*/
+        section {
+          background: beige;
+          padding: 20px;
+          margin-bottom: 20px;
+          border-radius: 15px;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+          max-width: 900px; /* le da un ancho a la linea biege*/
+          margin-left: auto;  /* centra la linea beige*/
+          margin-right:auto; /* centra la linea beige*/
+       }
+
+        /* esto es para agregar lineas horizontales y dividir las secciones */
+        hr {
+            border: 0;
+            height: 2px;
+            background: #ee6d03;
+            margin: 40px auto;
+            width: 50%;
+        }
+        /* esto es para que las imagenes se vean bien y se ajusten a los contenedores */
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 10px auto;
+            border-radius: 10px;
+        }
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse; /* une los bordes de las celdas */
+        }
+        th, td {
+            border: 1px solid rgb(44, 42, 62);
+            padding: 8px;
+            text-align: left;
+        }
+        ul {
+            text-align: left; 
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mi Autobiografía</h1>
+        
+        <nav>
+            <a href="#proyecto">Proyecto</a>
+            <a href="#historia">Mi Historia</a>
+            <a href="#galeria">Galería</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="proyecto">
+            <h2>Bienvenido a mi proyecto de autobiografía</h2>
+            <p>Edgard Yael Villarreal López
+                <br>
+                <small>LDSM404 - 21/09/25</small>
+            </p>
+        </section>
+
+        <hr> 
+        
+       <section id="historia">
+            <h2>Mi Historia</h2>
+            <p>Nací en León, Guanajuato, un 15 de septiembre de 2005. Soy hijo único. Mi mamá, <b>Yanitzy Jaqueline</b>, es maestra de preescolar y actualmente directora; y mi papá, <b>Edgard Rafael</b>, ha trabajado siempre en el ámbito social, enfocado en la protección ambiental y civil.</p>
+            <p>Cuando era pequeño, pasaba mis días con mis abuelos... Mi abuela, quien también fue maestra de primaria, me inculcó mucho el hábito del estudio desde temprana edad.</p>
+            <p>Por otro lado, mi abuelo tenía varios negocios de fábricas de tambores para curtir piel... Gracias a que él aún realizaba trabajos de carpintería y herrería, pasaba mis tardes con él, aprendiendo a utilizar herramientas y creando todo lo que me imaginaba.</p>
+            <p>Después de muchos años, decidí iniciar mi preparatoria en la <u>Universidad de Guanajuato</u>. Ahí descubrí que tenía habilidad para el ámbito social... Disfrutaba conocer los comportamientos, escribir mis pensamientos e ideas, y sobre todo realizar investigaciones.</p>
+            <p>Gracias a todo lo que viví en esa etapa, decidí que mi camino sería estudiar Derecho en la <u>Universidad de Guanajuato</u>... algo que no disfrutaba era que, aunque amaba la teoría, esta se volvía eterna para mí, sabiendo que no viviría nada de <em>práctica</em> al menos en varios semestres. Por ello, decidi por seguir lo que realmente me gustaba.</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Característica</th>
+                        <th>Derecho</th>
+                        <th>Desarrollo de Software</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Enfoque Principal</td>
+                        <td>Más de teoría y social</td>
+                        <td>Más practico y lógico</td>
+                    </tr>
+                    <tr>
+                        <td>Habilidades</td>
+                        <td>Investigación y argumentación</td>
+                        <td>Creación y resolución de problemas</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>Así decidí estudiar Desarrollo de Software. Aunque se me ha complicado, el hecho de poder llevar mi mente más allá y saber que estoy creando algo propio, y no simplemente siguiendo algo que ya existe, me emociona bastante.</p>
+            
+            <h2>Mis Hobbies y Gustos</h2>
+            <p>En cuanto a mis gustos, incluyen varios intereses que han formado parte de mi vida:</p>
+            <ul>
+                <li>Los autos, desde juguetes hasta una verdadera pasión.</li>
+                <li>La música, que me acompaña en todo momento.</li>
+                <li>La fotografía, que se convirtió en una actividad profesional.</li>
+                <li>Salir con mi novia, ya sea jugando videojuegos o a pasear.</li>
+            </ul>
+            <p>La fotografía, por otro lado, ha pasado de ser un gusto a convertirse en una actividad profesional. Trabajo haciendo fotos para graduaciones y sesiones generacionales en escuelas...</p>
+        </section>
+
+        <hr> 
+        
+        <section id="galeria">
+            <h2>Logros y familia</h2>
+            <figure>
+
+                <img src="images/foto-ella.jpg">
+                <figcaption>
+                    <p>Ella es mi novia; la conocí dentro de esta carrera. Me ha ayudado a aprender sobre este nuevo camino que tanto le apasiona, y siempre me apoya en mis metas y sueños, así como yo también lo hago con los suyos.</p>
+                </figcaption>
+            </figure>
+            <figure>
+                <img src="images/concurso.jpg">
+                <figcaption>
+                    <p>Durante la pandemia, tuve la oportunidad de participar en un concurso de fotografía organizado por COEPES, el cual logré ganar.</p>
+                </figcaption> 
+            </figure>
+            <figure>
+                <img src="images/graduacion.jpg">
+                <figcaption>
+                   <p>Este es uno de mis <strong>mayores logros</strong>: haberme graduado de la preparatoria. Fue una etapa que disfruté bastante.</p>
+                </figcaption>
+            </figure>
+             <figure>
+                <img src="images/total_foto.jpg">
+                <figcaption>
+                    <p>Logré fotografiar a 430 alumnos de 7 escuelas distintas.</p>
+                </figcaption>
+            </figure>
+             <figure>
+                <img src="images/new_auto.jpg">
+                <figcaption>
+                    <p>Gracias al apoyo de mi abuela, mi mamá y mi novia, pude cumplir con toda la carga de trabajo que implicó este año. Logré alcanzar una meta más: cambiar mi auto. Mi abuela y mi mamá me ayudaron en el proceso de enmarcar las fotos. Por su parte, mi novia me apoyó en temas de la universidad, ayudándome a mantenerme al día y equilibrar mis responsabilidades académicas con las laborales.</p>
+                </figcaption> 
+            </figure>
+            <figure>
+                <iframe
+                    width="560" 
+                    height="315" 
+                    src="https://www.youtube.com/embed/pXRviuL6vMY" 
+                    frameborder="0" 
+                    allowfullscreen>
+                </iframe> 
+                <figcaption>
+                    <p>Video de mi canción favorita: Stressed out - Twenty One Pilots</p>
+                </figcaption>
+            </figure>     
+        </section>
+    </main>
+</body>
+</html>
